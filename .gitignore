@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Home Credit competition data
+/data/raw/
+/data/*.csv
+/data/*.zip
